@@ -1,0 +1,32 @@
+{
+  "name": "gram",
+  "version": "1.0.0",
+  "description": "A full-stack Next.js app using OpenAI DALL·E 2, Prisma ORM (Neon PostgreSQL), and React. Generate, publish, and view AI images in a social feed.",
+  "main": "vitest.config.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "dev": "next dev --turbo",
+    "start": "next dev"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2",
+    "@prisma/adapter-neon": "^7.2.0",
+    "@prisma/client": "7.2.0",
+    "next": "16.1.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "prisma": "7.2.0",
+    "typescript": "^5.9.3",
+    "vitest": "4.0.16"
+  }
+}
